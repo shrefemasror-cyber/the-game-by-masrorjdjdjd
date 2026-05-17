@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خارنگەها قەدش</title>
+    <style>
+        body { background-color: #000; color: #fff; font-family: 'Tahoma', sans-serif; margin: 0; padding: 0; }
+        
+        /* سەرێ سایتێ و زمان */
+        .header { padding: 15px; display: flex; justify-content: center; gap: 10px; border-bottom: 1px solid #333; }
+        .lang-btn { background: none; border: 1px solid #d4a017; color: #d4a017; padding: 5px 15px; border-radius: 20px; cursor: pointer; }
+        .lang-btn.active { background: #d4a017; color: #000; }
+
+        /* ناڤێ خارنگەهێ */
+        .brand-section { text-align: center; padding: 30px 10px; }
+        .brand-section h1 { font-size: 35px; margin: 0; color: #fff; }
+        .brand-section p { color: #ccc; margin-top: 10px; }
+
+        /* پۆلێنکرنا خوارنان */
+        .categories { display: flex; overflow-x: auto; gap: 10px; padding: 10px; white-space: nowrap; scrollbar-width: none; }
+        .cat-btn { background: #1a1a1a; border: 1px solid #333; color: #fff; padding: 10px 25px; border-radius: 25px; cursor: pointer; }
+        .cat-btn.active { background: #d4a017; color: #000; border-color: #d4a017; }
+
+        /* کارتێن خوارنێ */
+        .menu-list { padding: 15px; }
+        .food-card { border: 2px solid #d4a017; border-radius: 20px; padding: 20px; margin-bottom: 20px; position: relative; }
+        .price-tag { background: #d4a017; color: #000; padding: 5px 12px; border-radius: 10px; font-weight: bold; position: absolute; top: -15px; right: 20px; }
+        .food-card h2 { color: #d4a017; margin: 10px 0; font-size: 24px; }
+        .food-card p { color: #ccc; font-size: 14px; margin: 0; }
+
+        /* بەشێ تەلەفۆنێ */
+        .footer-call { background: #d4a017; color: #000; text-align: center; padding: 20px; margin-top: 30px; font-weight: bold; }
+        .footer-call p { margin: 5px 0; font-size: 18px; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <button class="lang-btn">English</button>
+        <button class="lang-btn">عربي</button>
+        <button class="lang-btn active">کوردی</button>
+    </div>
+
+    <div class="brand-section">
+        <h1>خارنگەها قەدش</h1>
+        <p>خۆشترین تام ب تاما مالی</p>
+    </div>
+
+    <div class="categories">
+        <button class="cat-btn active">هەمی</button>
+        <button class="cat-btn">خارنین مالی</button>
+        <button class="cat-btn">برژانەک</button>
+        <button class="cat-btn">پیتزا</button>
+        <button class="cat-btn">فاست فوود</button>
+    </div>
+
+    <div class="menu-list">
+        <div class="food-card">
+            <div class="price-tag">IQD 10,000</div>
+            <h2>پیتزا شاهانە</h2>
+            <p>هەمی جۆرێن پیتزایێن ب تاما تایبەت</p>
+        </div>
+
+        <div class="food-card" style="border-color: #555;">
+            <div class="price-tag" style="background: #555; color: #fff;">IQD 5,000</div>
+            <h2>نەرگیلە</h2>
+            <p>هەمی جۆرێن تێکەهەڵ</p>
+        </div>
+    </div>
+
+    <div class="footer-call">
+        <p>بۆ داواکرنی تەلەفۆنی بکە:</p>
+        <p dir="ltr">0750 123 45 67</p>
+    </div>
+
+</body>
+</html>
